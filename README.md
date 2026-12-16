@@ -11,14 +11,18 @@
 #Structure :
 DSA-Java/
 |>Arrays/
-|   > TwoSum.java
+|      >TwoSum.java
 |>Two-Pointers/
 |
 |Sliding-Window/
 |
 |>Stack/
+|
 |>Binary-Search/
+|
 |>Linked-List/
+|
 |>Trees/
+|
 |>README.md
 |>HelloDSA.java
